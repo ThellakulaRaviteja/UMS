@@ -1,4 +1,4 @@
-# University Management System based on OOP
+# University Management Systemgit based on OOP
 
 import streamlit as st
 
